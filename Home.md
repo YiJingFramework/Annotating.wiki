@@ -2,16 +2,14 @@ Welcome to the `YiJingFramework.Annotating` wiki!
 
 ---
 
-`YiJingFramework.Annotating` 是 `YiJingFramework` 系列库中的一个包。
+`YiJingFramework.Annotating` 是 [YiJingFramework](https://yijingframework.github.io/) 中的一个包。此包提供了一个泛用的注解仓库结构。
 
-此包提供了一个泛用的注解结构。此所谓注解包括《周易》等。
-
-[这里](./Use-Cases)提供了此包的一些用例。
+此 Wiki 的目录可以在侧边栏找到。
 
 ---
 
-`YiJingFramework.Annotating` is one of the packages in `YiJingFramework` library (group).
+`YiJingFramework.Annotating` is one of the packages of [YiJingFramework](https://github.com/YiJingFramework/YiJingFramework/wiki). This package provides a general scheme of annotating stores.
 
-This package provides a general scheme for annotating like Zhouyi.
+Contents of the Wiki are listed in the sidebar.
 
-[Here](./Use-Cases) are some use cases of this package.
+> The English document is still being maintained. The [Legacy Use Cases](./Legacy-Use-Cases) might help.
